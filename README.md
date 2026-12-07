@@ -10,9 +10,12 @@ This is a repository for products (documents and binaries) developed by MightyLi
    - L2 Bridge with DDoS Mitigator
 2. **MightyADC**:
    - L4/L7 Load Balancer + AI Gateway + Anti-DDoS
-3. **MightyDDR**:
+3. **MightyDDI**:
    - L2 Bridge with DNS/DHCP/IPAM
    - L3 Router with DNS/DHCP/IPAM
    - L3 Server with DNS/DHCP/IPAM
 4. **Contact**:
    - www: `https://mightyconn.com`
+
+## 🚀 Blog
+   - https://slowbootkernelhacks.blogspot.com/2026/12/ebpf-xdp-anti-ddos-l4l7-load-balancer.html
