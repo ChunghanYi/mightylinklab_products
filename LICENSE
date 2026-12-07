@@ -1,0 +1,27 @@
+MightyLink Lab. Commercial Software License
+
+Copyright (c) 2026 MightyLink Lab. All rights reserved.
+
+This software, including its source code, binaries, documentation and
+related materials (the "Software"), is a commercial product and the
+proprietary property of MightyLink Lab. It is NOT open-source software and
+is NOT licensed under the MIT License or any other open-source license.
+
+The Software is sold to customers under a license agreement with
+MightyLink Lab.: a purchase grants the right to use the Software under the
+terms of that agreement, while all ownership, copyright and other
+intellectual property rights in the Software remain with MightyLink Lab.
+Without such an agreement, you may not use, copy, modify, merge, publish,
+distribute, sublicense, sell, reverse engineer, decompile or disassemble
+the Software, in whole or in part.
+
+Third-party open-source components included with the Software (such as
+FD.io VPP, HAProxy, FastNetMon, ISC Kea and BIND, Pihole-FTL) remain under their own
+licenses; this license does not change their terms.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, EXCEPT AS EXPRESSLY STATED IN THE LICENSE AGREEMENT. IN NO EVENT
+SHALL MIGHTYLINK LAB. BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+ARISING FROM THE USE OF THE SOFTWARE, EXCEPT AS PROVIDED IN THAT AGREEMENT.
+
+MightyLink Lab. - www.mightyconn.com
