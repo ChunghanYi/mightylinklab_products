@@ -18,4 +18,5 @@ This is a repository for products (documents and binaries) developed by MightyLi
    - www: `https://mightyconn.com`
 
 ## 🚀 Blog
-   - https://slowbootkernelhacks.blogspot.com/2026/12/ebpf-xdp-anti-ddos-l4l7-load-balancer.html
+   - https://slowbootkernelhacks.blogspot.com/2026/12/creating-network-security-product.html
+   - https://slowbootkernelhacks.blogspot.com/2026/12/creating-network-security-product_01042631563.html
